@@ -1,0 +1,13 @@
+# PT RegionMap (Minecraft 1.21.4 / Meteor Client)
+
+Meteor Client addon: minimap for KingSMP (4x3 clusters) and DonutSMP (9x9 regions).
+Data recovered from PT Addon 1.2.2 (MIT). Not compiled/tested by the author of this port.
+
+## Build
+Requires JDK 21 and Gradle 8.12.
+
+    gradle build          (or: gradle wrapper --gradle-version 8.12 && ./gradlew build)
+
+Jar: build/libs/pt-regionmap-1.0.0.jar. Put it in `mods` together with Meteor Client 1.21.4 and Fabric.
+
+Or push this folder to GitHub: the workflow in .github/workflows/build.yml builds the jar for you (Actions tab > Artifacts).
